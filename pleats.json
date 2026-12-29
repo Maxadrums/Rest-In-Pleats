@@ -1,0 +1,605 @@
+{
+ "key": "pleats",
+ "size_cm": {
+  "x": [-1505, 359],
+  "y": [-706, 740],
+  "z": [-152, 1604]
+ },
+ "doors": [
+  {
+   "part": "SM_D_pleats_door",
+   "hinge": [-20, -78, 17],
+   "open_degrees": 97,
+   "note": "front door, a coffin lid, swings in"
+  },
+  {
+   "part": "SM_D_pleats_door2",
+   "hinge": [-1040, -297, 17],
+   "open_degrees": -96,
+   "note": "back door to the quay, swings in"
+  }
+ ],
+ "lights": [
+  {
+   "name": "washers left",
+   "at": [-275, 215, 135],
+   "color": [0.3, 0.72, 1],
+   "candela": 3.4,
+   "radius": 450
+  },
+  {
+   "name": "washer right",
+   "at": [-510, 200, 150],
+   "color": [0.15, 1, 0.75],
+   "candela": 2,
+   "radius": 360
+  },
+  {
+   "name": "table lamp",
+   "at": [-535, 182, 164],
+   "color": [1, 0.62, 0.34],
+   "candela": 1.5,
+   "radius": 450
+  },
+  {
+   "name": "on Mort",
+   "at": [-400, -35, 200],
+   "color": [1, 0.82, 0.64],
+   "candela": 1.7,
+   "radius": 380
+  },
+  {
+   "name": "edge of Mort",
+   "at": [-620, -105, 190],
+   "color": [0.3, 0.72, 1],
+   "candela": 2,
+   "radius": 280
+  },
+  {
+   "name": "entrance lamp",
+   "at": [-205, -105, 254],
+   "color": [1, 0.62, 0.34],
+   "candela": 4.2,
+   "radius": 600
+  },
+  {
+   "name": "boiler fire",
+   "at": [-782, 155, 75],
+   "color": [1, 0.5, 0.15],
+   "candela": 5.5,
+   "radius": 460
+  },
+  {
+   "name": "dirty tank",
+   "at": [-895, 95, 135],
+   "color": [0.25, 1, 0.12],
+   "candela": 2.4,
+   "radius": 340
+  },
+  {
+   "name": "clean tank",
+   "at": [-895, -85, 135],
+   "color": [0.3, 0.72, 1],
+   "candela": 3.2,
+   "radius": 380
+  },
+  {
+   "name": "over the press",
+   "at": [-795, -175, 245],
+   "color": [1, 0.62, 0.34],
+   "candela": 3.4,
+   "radius": 380
+  },
+  {
+   "name": "niches",
+   "at": [-850, 220, 500],
+   "color": [0.3, 0.72, 1],
+   "candela": 5.4,
+   "radius": 480
+  },
+  {
+   "name": "reunited",
+   "at": [-800, 175, 515],
+   "color": [1, 0.62, 0.16],
+   "candela": 3.6,
+   "radius": 420
+  },
+  {
+   "name": "blind date",
+   "at": [-850, -170, 515],
+   "color": [1, 0.62, 0.34],
+   "candela": 3.4,
+   "radius": 380
+  },
+  {
+   "name": "top of the stairs",
+   "at": [-770, -190, 560],
+   "color": [1, 0.62, 0.34],
+   "candela": 2.2,
+   "radius": 420
+  },
+  {
+   "name": "difficult customers",
+   "at": [-205, -215, 545],
+   "color": [1, 0.62, 0.34],
+   "candela": 3,
+   "radius": 340
+  },
+  {
+   "name": "on the gown",
+   "at": [-285, 105, 575],
+   "color": [1, 0.82, 0.64],
+   "candela": 4.6,
+   "radius": 520
+  },
+  {
+   "name": "over the table",
+   "at": [-395, 245, 544],
+   "color": [1, 0.82, 0.64],
+   "candela": 5,
+   "radius": 600
+  },
+  {
+   "name": "tailor door",
+   "at": [-505, -75, 530],
+   "color": [1, 0.62, 0.34],
+   "candela": 3.4,
+   "radius": 460
+  },
+  {
+   "name": "the sun",
+   "at": [-135, 20, 1035],
+   "color": [1, 0.7, 0.28],
+   "candela": 15,
+   "radius": 850
+  },
+  {
+   "name": "warm sand",
+   "at": [-370, -75, 910],
+   "color": [1, 0.62, 0.16],
+   "candela": 4.5,
+   "radius": 550
+  },
+  {
+   "name": "sand chute",
+   "at": [-737, -175, 755],
+   "color": [1, 0.62, 0.16],
+   "candela": 2.4,
+   "radius": 340
+  },
+  {
+   "name": "table lamp",
+   "at": [-700, 310, 813],
+   "color": [1, 0.62, 0.34],
+   "candela": 2.4,
+   "radius": 450
+  },
+  {
+   "name": "attic back",
+   "at": [-690, 10, 875],
+   "color": [1, 0.82, 0.64],
+   "candela": 4.6,
+   "radius": 550
+  },
+  {
+   "name": "moonlight left",
+   "at": [260, 860, 1720],
+   "color": [0.62, 0.72, 1],
+   "candela": 95,
+   "radius": 1700
+  },
+  {
+   "name": "moonlight right",
+   "at": [-340, -840, 1780],
+   "color": [0.62, 0.72, 1],
+   "candela": 95,
+   "radius": 1700
+  },
+  {
+   "name": "on the blade",
+   "at": [320, -160, 760],
+   "color": [0.62, 0.88, 1],
+   "candela": 3.4,
+   "radius": 600
+  },
+  {
+   "name": "sign",
+   "at": [307, 25, 613],
+   "color": [0.62, 0.88, 1],
+   "candela": 6.5,
+   "radius": 800
+  },
+  {
+   "name": "inside the hood",
+   "at": [100, 20, 860],
+   "color": [0.3, 0.72, 1],
+   "candela": 2.6,
+   "radius": 550
+  },
+  {
+   "name": "door lantern left",
+   "at": [26, 118, 225],
+   "color": [1, 0.5, 0.15],
+   "candela": 5,
+   "radius": 600
+  },
+  {
+   "name": "door lantern right",
+   "at": [26, -118, 225],
+   "color": [1, 0.5, 0.15],
+   "candela": 5,
+   "radius": 600
+  },
+  {
+   "name": "neon hanger",
+   "at": [175, 437, 475],
+   "color": [0.3, 0.72, 1],
+   "candela": 2.6,
+   "radius": 450
+  },
+  {
+   "name": "right lantern",
+   "at": [-140, -416, 233],
+   "color": [1, 0.5, 0.15],
+   "candela": 4,
+   "radius": 600
+  },
+  {
+   "name": "drying yard",
+   "at": [-450, 865, 250],
+   "color": [0.3, 0.72, 1],
+   "candela": 3,
+   "radius": 650
+  },
+  {
+   "name": "on the care label",
+   "at": [-610, 690, 310],
+   "color": [1, 0.82, 0.64],
+   "candela": 2.4,
+   "radius": 500
+  },
+  {
+   "name": "hourglass low",
+   "at": [-555, -667, 200],
+   "color": [1, 0.62, 0.16],
+   "candela": 5.5,
+   "radius": 700
+  },
+  {
+   "name": "hourglass high",
+   "at": [-525, -672, 460],
+   "color": [1, 0.62, 0.16],
+   "candela": 4,
+   "radius": 650
+  },
+  {
+   "name": "the stopped watch",
+   "at": [-1270, 162, 750],
+   "color": [0.3, 0.72, 1],
+   "candela": 7,
+   "radius": 650
+  },
+  {
+   "name": "wheel",
+   "at": [-1540, -35, 155],
+   "color": [0.25, 1, 0.12],
+   "candela": 15,
+   "radius": 950
+  },
+  {
+   "name": "quay lantern",
+   "at": [-1086, -120, 208],
+   "color": [1, 0.5, 0.15],
+   "candela": 4,
+   "radius": 600
+  },
+  {
+   "name": "clean water",
+   "at": [-1288, -170, 0],
+   "color": [0.3, 0.72, 1],
+   "candela": 4.5,
+   "radius": 600
+  }
+ ],
+ "moving": [
+  {
+   "part": "SM_D_pleats_hang01",
+   "type": "path",
+   "pivot": [-788, 170, 298],
+   "start_cm": 32,
+   "yaw_at_start": -90
+  },
+  {
+   "part": "SM_D_pleats_hang02",
+   "type": "path",
+   "pivot": [-726, 170, 298],
+   "start_cm": 94,
+   "yaw_at_start": -90
+  },
+  {
+   "part": "SM_D_pleats_hang03",
+   "type": "path",
+   "pivot": [-665, 170, 298],
+   "start_cm": 155,
+   "yaw_at_start": -90
+  },
+  {
+   "part": "SM_D_pleats_hang04",
+   "type": "path",
+   "pivot": [-603, 170, 298],
+   "start_cm": 217,
+   "yaw_at_start": -90
+  },
+  {
+   "part": "SM_D_pleats_hang05",
+   "type": "path",
+   "pivot": [-542, 170, 298],
+   "start_cm": 278,
+   "yaw_at_start": -90
+  },
+  {
+   "part": "SM_D_pleats_hang06",
+   "type": "path",
+   "pivot": [-480, 170, 298],
+   "start_cm": 340,
+   "yaw_at_start": -90
+  },
+  {
+   "part": "SM_D_pleats_hang07",
+   "type": "path",
+   "pivot": [-419, 170, 298],
+   "start_cm": 401,
+   "yaw_at_start": -90
+  },
+  {
+   "part": "SM_D_pleats_hang08",
+   "type": "path",
+   "pivot": [-357, 170, 298],
+   "start_cm": 463,
+   "yaw_at_start": -90
+  },
+  {
+   "part": "SM_D_pleats_hang09",
+   "type": "path",
+   "pivot": [-296, 170, 298],
+   "start_cm": 524,
+   "yaw_at_start": -90
+  },
+  {
+   "part": "SM_D_pleats_hang10",
+   "type": "path",
+   "pivot": [-235, 167, 298],
+   "start_cm": 586,
+   "yaw_at_start": -108
+  },
+  {
+   "part": "SM_D_pleats_hang11",
+   "type": "path",
+   "pivot": [-193, 124, 298],
+   "start_cm": 647,
+   "yaw_at_start": -163
+  },
+  {
+   "part": "SM_D_pleats_hang12",
+   "type": "path",
+   "pivot": [-203, 66, 298],
+   "start_cm": 709,
+   "yaw_at_start": -217
+  },
+  {
+   "part": "SM_D_pleats_hang13",
+   "type": "path",
+   "pivot": [-256, 40, 298],
+   "start_cm": 770,
+   "yaw_at_start": -270
+  },
+  {
+   "part": "SM_D_pleats_hang14",
+   "type": "path",
+   "pivot": [-318, 40, 298],
+   "start_cm": 832,
+   "yaw_at_start": -270
+  },
+  {
+   "part": "SM_D_pleats_hang15",
+   "type": "path",
+   "pivot": [-379, 40, 298],
+   "start_cm": 894,
+   "yaw_at_start": -270
+  },
+  {
+   "part": "SM_D_pleats_hang16",
+   "type": "path",
+   "pivot": [-441, 40, 298],
+   "start_cm": 955,
+   "yaw_at_start": -270
+  },
+  {
+   "part": "SM_D_pleats_hang17",
+   "type": "path",
+   "pivot": [-502, 40, 298],
+   "start_cm": 1017,
+   "yaw_at_start": -270
+  },
+  {
+   "part": "SM_D_pleats_hang18",
+   "type": "path",
+   "pivot": [-564, 40, 298],
+   "start_cm": 1078,
+   "yaw_at_start": -270
+  },
+  {
+   "part": "SM_D_pleats_hang19",
+   "type": "path",
+   "pivot": [-625, 40, 298],
+   "start_cm": 1140,
+   "yaw_at_start": -270
+  },
+  {
+   "part": "SM_D_pleats_hang20",
+   "type": "path",
+   "pivot": [-687, 40, 298],
+   "start_cm": 1201,
+   "yaw_at_start": -270
+  },
+  {
+   "part": "SM_D_pleats_hang21",
+   "type": "path",
+   "pivot": [-749, 40, 298],
+   "start_cm": 1263,
+   "yaw_at_start": -270
+  },
+  {
+   "part": "SM_D_pleats_hang22",
+   "type": "path",
+   "pivot": [-810, 40, 298],
+   "start_cm": 1324,
+   "yaw_at_start": -270
+  },
+  {
+   "part": "SM_D_pleats_hang23",
+   "type": "path",
+   "pivot": [-866, 59, 298],
+   "start_cm": 1386,
+   "yaw_at_start": -315
+  },
+  {
+   "part": "SM_D_pleats_hang24",
+   "type": "path",
+   "pivot": [-884, 116, 298],
+   "start_cm": 1447,
+   "yaw_at_start": -370
+  },
+  {
+   "part": "SM_D_pleats_hang25",
+   "type": "path",
+   "pivot": [-849, 163, 298],
+   "start_cm": 1509,
+   "yaw_at_start": -424
+  },
+  {
+   "part": "SM_D_pleats_wheel",
+   "type": "rotate",
+   "pivot": [-1245, 245, 225],
+   "axis": "X",
+   "degrees_per_second": -7
+  }
+ ],
+ "rail": {
+  "note": "closed loop for the parts of type path: from start along +X at y = z1, half circle, back along -X at y = z0, half circle",
+  "x0": -820,
+  "x1": -255,
+  "y0": 40,
+  "y1": 170,
+  "z": 298,
+  "length_cm": 1538,
+  "speed_cm_per_second": 11
+ },
+ "steam": [
+  {
+   "name": "press",
+   "at": [-795, -260, 125],
+   "direction": [0, 0.3, 1],
+   "width_cm": 50,
+   "height_cm": 90,
+   "strength": 0.5
+  },
+  {
+   "name": "sleeve left",
+   "at": [-125, 635, 465],
+   "direction": [0, 1, -0.25],
+   "width_cm": 80,
+   "height_cm": 260,
+   "strength": 0.9
+  },
+  {
+   "name": "sleeve right",
+   "at": [-125, -595, 465],
+   "direction": [0, -1, -0.25],
+   "width_cm": 80,
+   "height_cm": 260,
+   "strength": 0.9
+  },
+  {
+   "name": "chimney",
+   "at": [-395, 152, 1507],
+   "direction": [0, 0, 1],
+   "width_cm": 90,
+   "height_cm": 420,
+   "strength": 1
+  },
+  {
+   "name": "chimney",
+   "at": [-566, -123, 1582],
+   "direction": [0, 0, 1],
+   "width_cm": 119,
+   "height_cm": 420,
+   "strength": 1
+  },
+  {
+   "name": "chimney",
+   "at": [-698, 131, 1462],
+   "direction": [0, 0, 1],
+   "width_cm": 79,
+   "height_cm": 420,
+   "strength": 1
+  },
+  {
+   "name": "chimney",
+   "at": [-844, -111, 1532],
+   "direction": [0, 0, 1],
+   "width_cm": 104,
+   "height_cm": 420,
+   "strength": 1
+  },
+  {
+   "name": "chimney",
+   "at": [-992, 194, 1352],
+   "direction": [0, 0, 1],
+   "width_cm": 72,
+   "height_cm": 420,
+   "strength": 1
+  },
+  {
+   "name": "front vent",
+   "at": [15, 260, 36],
+   "direction": [1, 0, 0.2],
+   "width_cm": 50,
+   "height_cm": 140,
+   "strength": 0.7
+  },
+  {
+   "name": "left vent",
+   "at": [-310, 442, 255],
+   "direction": [0, 1, 0.2],
+   "width_cm": 55,
+   "height_cm": 180,
+   "strength": 0.75
+  },
+  {
+   "name": "left vent",
+   "at": [-540, 442, 255],
+   "direction": [0, 1, 0.2],
+   "width_cm": 55,
+   "height_cm": 180,
+   "strength": 0.75
+  },
+  {
+   "name": "left vent",
+   "at": [-740, 442, 255],
+   "direction": [0, 1, 0.2],
+   "width_cm": 55,
+   "height_cm": 180,
+   "strength": 0.75
+  },
+  {
+   "name": "outlet",
+   "at": [-1268, -170, -35],
+   "direction": [-0.3, 0, 1],
+   "width_cm": 100,
+   "height_cm": 160,
+   "strength": 0.6
+  }
+ ],
+ "credits": ["Design, model and code made for Spectralvania. Characters and artwork belong to Spectralvania.", "Craft studied from davethegun's buildings. No geometry, code or drawings of theirs are used.", "Rock Face texture by Greg Zaal and Dario Barresi, Rough Wood texture by Rob Tuytel, Poly Haven, CC0.", "Moss texture from the Spectralvania town textures. Wool, plaster, metal, pictures and printed signs are drawn by the code.", "Fonts: Pirata One, Patrick Hand and IM Fell DW Pica, SIL Open Font License 1.1.", "Browser page: three.js and three-mesh-bvh, MIT."]
+}

@@ -1,0 +1,27 @@
+{
+ "name": "rest-in-pleats",
+ "version": "1.1.0",
+ "private": true,
+ "type": "module",
+ "description": "Code that builds Rest in Pleats, the laundry of Mortimer J. Comsabach",
+ "scripts": {
+  "build": "node build.mjs",
+  "fast": "node build.mjs --fast",
+  "signs": "node atlas.mjs",
+  "walk": "node walktest.mjs",
+  "faces": "node facecheck.mjs",
+  "check": "node check.mjs",
+  "flicker": "node flicker.mjs",
+  "previews": "node shots.mjs ../previews views && node shots.mjs ../previews extra"
+ },
+ "dependencies": {
+  "delaunator": "^5.1.0",
+  "esbuild": "^0.28.2",
+  "meshoptimizer": "^0.22.0",
+  "opentype.js": "^2.0.2",
+  "playwright-core": "^1.66.1",
+  "sharp": "^0.35.6",
+  "three": "0.170.0",
+  "three-mesh-bvh": "0.7.8"
+ }
+}

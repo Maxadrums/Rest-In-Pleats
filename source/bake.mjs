@@ -1,0 +1,15 @@
+// Worker: soft corner shadow (goes into the .glb) and coloured light with shadows (only for the browser page).
+import {parentPort,workerData as w} from 'worker_threads';import {T,mix} from './lib.mjs';import {MeshBVH} from 'three-mesh-bvh';
+const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(new Float32Array(w.pos),3));g.setIndex(new T.BufferAttribute(new Uint32Array(w.idx).slice(),1));const bvh=MeshBVH.deserialize(w.bvh,g,{setIndex:true});
+const P=new Float32Array(w.vp),N=new Float32Array(w.vn),AO=new Float32Array(w.ao),LI=new Float32Array(w.li),DI=new Float32Array(w.di),ray=new T.Ray(),K=w.rays,dirs=[];for(let i=0;i<K;i++){const y=Math.sqrt(1-(i+.5)/K),r=Math.sqrt(1-y*y),a=i*2.39996;dirs.push([Math.cos(a)*r,y,Math.sin(a)*r])}
+const JI=K<12?[[0,0,0]]:[[.13,.05,.05],[-.08,.06,.12],[-.06,-.1,-.12],[.05,-.04,-.13]];const o=ray.origin,d=ray.direction,n=new T.Vector3(),t=new T.Vector3(),b=new T.Vector3();const moon=new T.Vector3(.62,.56,.42).normalize(),moon2=new T.Vector3(-.8,.62,-.62).normalize();
+for(let i=w.from;i<w.to;i++){const x=P[i*3],y=P[i*3+1],z=P[i*3+2];n.set(N[i*3],N[i*3+1],N[i*3+2]);const e=.012;o.set(x+n.x*e,y+n.y*e,z+n.z*e);t.set(Math.abs(n.y)<.9?0:1,Math.abs(n.y)<.9?1:0,0).cross(n).normalize();b.crossVectors(n,t);let occ=0,sky=0;const rot=(Math.sin(x*91.7+y*37.3+z*53.1)*43758.5%1)*6.28,cr=Math.cos(rot),sr=Math.sin(rot);
+ for(const q of dirs){const qx=q[0]*cr-q[2]*sr,qz=q[0]*sr+q[2]*cr;d.set(t.x*qx+n.x*q[1]+b.x*qz,t.y*qx+n.y*q[1]+b.y*qz,t.z*qx+n.z*q[1]+b.z*qz);const h=bvh.raycastFirst(ray,T.DoubleSide);if(!h){sky+=Math.max(0,.35+.65*d.y)}else occ+=Math.max(0,1-h.distance/.9)}
+ const a=1-occ/K;AO[i]=a;let R=0,G=0,B=0,X=0,Y=0,Z=0;const sk=sky/K;R+=.15*sk;G+=.095*sk;B+=.29*sk;X+=n.x*sk*.05;Y+=n.y*sk*.05;Z+=n.z*sk*.05;
+ const mn=n.dot(moon);if(mn>0&&y>-.1){d.copy(moon);if(!bvh.raycastFirst(ray,T.DoubleSide)){const k=mn*.85;R+=.42*k;G+=.46*k;B+=1*k;X+=moon.x*k*.5;Y+=moon.y*k*.5;Z+=moon.z*k*.5}}
+ // the big moon behind the house: a cool rim on the back, the right side and the roof
+ const m2=n.dot(moon2);if(m2>0&&y>-.1){d.copy(moon2);if(!bvh.raycastFirst(ray,T.DoubleSide)){const k=m2*.5;R+=.36*k;G+=.42*k;B+=1*k;X+=moon2.x*k*.5;Y+=moon2.y*k*.5;Z+=moon2.z*k*.5}}
+ for(const L of w.lights){const lx=L.p[0]-o.x,ly=L.p[1]-o.y,lz=L.p[2]-o.z,q=lx*lx+ly*ly+lz*lz;if(q>L.r*L.r)continue;const s=Math.sqrt(q),dx=lx/s,dy=ly/s,dz=lz/s,c=n.x*dx+n.y*dy+n.z*dz,f=(1-(s/L.r)**4)**2/(q+.62)*L.cd*1.12;let vis=0;if(c>-.15){for(const J of JI){const jx=L.p[0]+J[0]-o.x,jy=L.p[1]+J[1]-o.y,jz=L.p[2]+J[2]-o.z,js=Math.hypot(jx,jy,jz);d.set(jx/js,jy/js,jz/js);const h=bvh.raycastFirst(ray,T.DoubleSide);vis+=!h||h.distance>js-(L.s??.16)-.05?1/JI.length:0}}
+  const fill=.085*a*Math.min(f,1.2)*(L.nofill?0:1)*mix(L.wall??.35,1,vis);const k=vis*Math.max(0,c)*f+fill;if(k<=0)continue;R+=L.c[0]*k;G+=L.c[1]*k;B+=L.c[2]*k;const l=(L.c[0]*.3+L.c[1]*.5+L.c[2]*.2)*vis*f;X+=dx*l;Y+=dy*l;Z+=dz*l}
+ const sh=.35+.65*a;LI[i*3]=R*sh;LI[i*3+1]=G*sh;LI[i*3+2]=B*sh;const l=Math.hypot(X,Y,Z)||1;DI[i*3]=X/l;DI[i*3+1]=Y/l;DI[i*3+2]=Z/l}
+parentPort.postMessage('ok');
